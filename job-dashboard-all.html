@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Job Portals Dashboard</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+}
+
+body {
+background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+padding:20px;
+}
+
+.container {
+width: 100%;
+max-width: 1200px;
+padding: 30px;
+background: rgba(255,255,255,0.09);
+border-radius: 20px;
+backdrop-filter: blur(10px);
+border: 1px solid rgba(255,255,255,0.2);
+box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+}
+
+h2 {
+text-align: center;
+color: #fff;
+margin-bottom: 20px;
+font-size: 28px;
+font-weight: 600;
+}
+
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+gap: 18px;
+}
+
+.card {
+background: rgba(255,255,255,0.15);
+border-radius: 14px;
+text-align: center;
+padding: 20px;
+cursor: pointer;
+transition: 0.3s;
+border: 1px solid rgba(255,255,255,0.3);
+}
+
+.card:hover {
+transform: translateY(-6px);
+background: rgba(255,255,255,0.30);
+}
+
+.card i {
+font-size: 32px;
+margin-bottom: 10px;
+color: #fff;
+}
+
+.card p {
+font-size: 14px;
+color: #fff;
+font-weight: 500;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>All Job Portals Dashboard</h2>
+
+<div class="grid">
+
+<!-- Indian Job Portals -->
+<div class="card" onclick="window.open('https://www.naukri.com','_blank')"><i class="fas fa-briefcase"></i><p>Naukri</p></div>
+<div class="card" onclick="window.open('https://www.timesjobs.com','_blank')"><i class="fas fa-clock"></i><p>TimesJobs</p></div>
+<div class="card" onclick="window.open('https://www.freshersworld.com','_blank')"><i class="fa-solid fa-user-graduate"></i><p>Freshersworld</p></div>
+<div class="card" onclick="window.open('https://www.shine.com','_blank')"><i class="fas fa-user-tie"></i><p>Shine</p></div>
+<div class="card" onclick="window.open('https://www.foundit.in','_blank')"><i class="fas fa-user-check"></i><p>Foundit (Monster)</p></div>
+
+<!-- International Portals -->
+<div class="card" onclick="window.open('https://www.linkedin.com/jobs','_blank')"><i class="fab fa-linkedin"></i><p>LinkedIn Jobs</p></div>
+<div class="card" onclick="window.open('https://www.indeed.com','_blank')"><i class="fas fa-search"></i><p>Indeed</p></div>
+<div class="card" onclick="window.open('https://www.glassdoor.com','_blank')"><i class="fas fa-building"></i><p>Glassdoor</p></div>
+<div class="card" onclick="window.open('https://www.ziprecruiter.com','_blank')"><i class="fas fa-id-card"></i><p>ZipRecruiter</p></div>
+<div class="card" onclick="window.open('https://www.careerbuilder.com','_blank')"><i class="fas fa-clipboard-check"></i><p>CareerBuilder</p></div>
+
+<!-- Govt Job Portals -->
+<div class="card" onclick="window.open('https://www.ncs.gov.in','_blank')"><i class="fa-solid fa-landmark"></i><p>NCS Govt Portal</p></div>
+<div class="card" onclick="window.open('https://www.upsc.gov.in','_blank')"><i class="fa-solid fa-gavel"></i><p>UPSC</p></div>
+<div class="card" onclick="window.open('https://ssc.nic.in','_blank')"><i class="fa-solid fa-building-columns"></i><p>SSC</p></div>
+<div class="card" onclick="window.open('https://indianrailways.gov.in','_blank')"><i class="fa-solid fa-train"></i><p>Railway Jobs</p></div>
+<div class="card" onclick="window.open('https://rpsc.rajasthan.gov.in','_blank')"><i class="fa-solid fa-briefcase"></i><p>State PSC Jobs</p></div>
+
+<!-- Internship Platforms -->
+<div class="card" onclick="window.open('https://internshala.com','_blank')"><i class="fas fa-graduation-cap"></i><p>Internshala</p></div>
+<div class="card" onclick="window.open('https://www.naukri.com/internships','_blank')"><i class="fas fa-lightbulb"></i><p>Naukri Internship</p></div>
+
+<!-- Remote Jobs -->
+<div class="card" onclick="window.open('https://remoteok.com','_blank')"><i class="fas fa-laptop-house"></i><p>RemoteOK</p></div>
+<div class="card" onclick="window.open('https://weworkremotely.com','_blank')"><i class="fas fa-satellite"></i><p>We Work Remotely</p></div>
+
+<!-- Freelancing -->
+<div class="card" onclick="window.open('https://www.upwork.com','_blank')"><i class="fas fa-globe"></i><p>Upwork</p></div>
+<div class="card" onclick="window.open('https://www.fiverr.com','_blank')"><i class="fas fa-handshake"></i><p>Fiverr</p></div>
+<div class="card" onclick="window.open('https://www.freelancer.com','_blank')"><i class="fas fa-users"></i><p>Freelancer</p></div>
+
+<!-- Tech Job Boards -->
+<div class="card" onclick="window.open('https://www.hirist.com','_blank')"><i class="fas fa-code"></i><p>Hirist (Tech)</p></div>
+<div class="card" onclick="window.open('https://www.kalakrruti.in','_blank')"><i class="fas fa-bolt"></i><p>Tech Mahindra Careers</p></div>
+
+</div>
+</div>
+</body>
+</html>
